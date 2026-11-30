@@ -12,6 +12,7 @@ app.use("/api/notifications", require("./routes/notifications"));
 app.use("/api/history", require("./routes/history"));
 app.use("/api/auth", require("./routes/auth"));
 app.use("/api/queues", require("./routes/queues"));
+app.use("/api/reports", require("./routes/reports"));
 // team members add routes above this line
 
 app.use(notFound);
