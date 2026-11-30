@@ -49,3 +49,37 @@ export async function apiRequest(path, { method = "GET", body } = {}) {
   }
   return data;
 }
+
+export async function downloadFile(path, fallbackName) {
+  const token = getToken();
+  let response;
+  try {
+    response = await fetch(`${API_URL}${path}`, {
+      headers: token ? { Authorization: `Bearer ${token}` } : {},
+    });
+  } catch {
+    throw new Error(
+      "Cannot reach the server. Check that the backend is running.",
+    );
+  }
+  if (!response.ok) {
+    let message = "Download failed. Please try again.";
+    try {
+      message = (await response.json()).error || message;
+    } catch {
+      /* non-JSON */
+    }
+    const error = new Error(message);
+    error.status = response.status;
+    throw error;
+  }
+  const blob = await response.blob();
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = fallbackName;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+}

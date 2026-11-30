@@ -1,0 +1,9 @@
+Entry ID,User ID,Email,Service ID,Service,Joined At,Ended At,Outcome
+8,2,user@queuesmart.test,2,Enrollment Support,2026-11-30T19:20:26.451Z,2026-11-30T19:20:35.383Z,served
+7,2,user@queuesmart.test,2,Enrollment Support,2026-11-30T19:20:09.275Z,2026-11-30T19:20:17.555Z,served
+6,2,user@queuesmart.test,1,Student Inquiries,2026-11-30T19:19:34.783Z,2026-11-30T19:19:59.767Z,served
+5,2,user@queuesmart.test,2,Enrollment Support,2026-11-30T19:18:29.724Z,2026-11-30T19:18:29.856Z,canceled
+4,2,user@queuesmart.test,2,Enrollment Support,2026-11-30T19:18:29.336Z,2026-11-30T19:18:29.463Z,canceled
+3,2,user@queuesmart.test,2,Enrollment Support,2026-11-30T19:18:28.878Z,2026-11-30T19:18:29.005Z,canceled
+2,2,user@queuesmart.test,2,Enrollment Support,2026-11-30T19:18:26.636Z,2026-11-30T19:18:27.014Z,canceled
+1,2,user@queuesmart.test,1,Student Inquiries,2026-11-30T19:18:22.205Z,2026-11-30T19:18:25.888Z,canceled
