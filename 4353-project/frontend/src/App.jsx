@@ -21,6 +21,7 @@ import {
   getCurrentUser,
   logout as clearSession,
 } from "./auth/services/authService.js";
+import Reports from "./pages/admin/Reports";
 
 function AuthenticationLayout() {
   return (
@@ -146,6 +147,7 @@ export default function App() {
         <Route path="/admin" element={<AdminDashboard />} />
         <Route path="/admin/services" element={<ServiceManagement />} />
         <Route path="/admin/queues" element={<QueueManagement />} />
+        <Route path="/admin/reports" element={<Reports />} />
       </Route>
       <Route
         path="*"
