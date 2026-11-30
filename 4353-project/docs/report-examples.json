@@ -1,0 +1,37 @@
+{
+  "participation": {
+    "rows": [
+      {
+        "entryId": 101,
+        "userId": 2,
+        "email": "user@queuesmart.test",
+        "serviceId": 1,
+        "service": "Student Inquiries",
+        "joinedAt": "2026-11-01T09:00:00.000Z",
+        "endedAt": "2026-11-01T09:10:00.000Z",
+        "outcome": "served"
+      }
+    ]
+  },
+  "services": {
+    "rows": [
+      {
+        "serviceId": 1,
+        "name": "Student Inquiries",
+        "description": "General help desk",
+        "durationMin": 10,
+        "priority": "medium",
+        "status": "open",
+        "waiting": 0,
+        "served": 1,
+        "canceled": 0
+      }
+    ]
+  },
+  "stats": {
+    "overall": { "usersServed": 1, "servedEntries": 1, "averageWaitMin": 10 },
+    "byService": [
+      { "serviceId": 1, "name": "Student Inquiries", "usersServed": 1, "servedEntries": 1, "averageWaitMin": 10 }
+    ]
+  }
+}
