@@ -1,0 +1,4 @@
+Service ID,Name,Description,Duration (min),Priority,Status,Waiting,Served,Canceled
+1,Student Inquiries,General help desk,10,medium,open,0,1,1
+2,Enrollment Support,Course changes and enrollment,15,high,open,0,2,4
+3,IT Helpdesk,"Password resets, Wi-Fi",8,low,closed,0,0,0
