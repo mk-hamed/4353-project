@@ -12,3 +12,15 @@
   font-size: 13px;
 }
 .qs-user-surface .badge.almost-ready { background: #e6f1f5; color: #2d6479; }
+
+/* Smart feature: "shorter wait" suggestion under a service card (Member 3). */
+.qs-user-surface .qs-suggestion {
+  background: #e6f1f5;
+  color: #1f4a5b;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-top: 12px;
+  font-size: 13.5px;
+}
+.qs-user-surface .qs-suggestion p { margin: 0 0 8px; }
+.qs-user-surface .qs-suggestion-note { margin: 10px 0 0; }

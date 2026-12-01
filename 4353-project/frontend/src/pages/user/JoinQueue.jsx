@@ -2,6 +2,8 @@ import { useCallback, useEffect, useState } from "react";
 import { useQueue } from "../../context/QueueContext";
 import { listServices } from "../../services/serviceApi";
 import { getQueueSummaries } from "../../services/queueApi";
+import { useAlternatives } from "../../hooks/useAlternatives";
+import SuggestionCard from "../../components/user/SuggestionCard";
 import "../../queue-screens.css";
 
 export default function JoinQueue() {
@@ -31,6 +33,11 @@ export default function JoinQueue() {
       setLoading(false);
     }
   }, [refreshQueue]);
+
+  // Smart feature: for each open service, ask whether another open service is faster.
+  // Only needed while the user is not in a queue; a failure here never blocks joining.
+  const openServiceIds = services.filter((s) => s.status === "open").map((s) => s.id);
+  const alternatives = useAlternatives(openServiceIds, joinedId === null);
 
   useEffect(() => {
     load();
@@ -95,6 +102,14 @@ export default function JoinQueue() {
               >
                 Join Queue
               </button>
+            )}
+            {!isClosed && (
+              <SuggestionCard
+                entry={alternatives[String(s.id)]}
+                enabled={joinedId === null}
+                busy={busyId !== null}
+                onSelect={(altId) => run(altId, () => joinQueue(altId))}
+              />
             )}
           </div>
         );
